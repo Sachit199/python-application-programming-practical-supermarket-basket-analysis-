@@ -60,8 +60,6 @@ A supermarket in Solan wants to understand which products are bought together to
 ```text
 python-application-programming-practical-supermarket-basket-analysis-/
 ├── GF202563859_P6-Q02.py        # Main Python script for basket analysis and plotting
-├── cooccurrence_heatmap.png     # Generated annotated heatmap of item co-occurrence
-├── item_support_bar.png         # Generated bar chart of item support
 └── README.md                    # Project documentation
 ```
 
@@ -128,16 +126,6 @@ Excluding diagonal self-pairs, the highest co-occurrence count is **3 bills**, r
 - **Support(`milk`)**: `0.750` (6 of 8 bills)
 - **Confidence(`bread -> milk`)**: `0.750` (3 of 4 bread bills also contain milk)
 - **Confidence(`milk -> bread`)**: `0.500` (3 of 6 milk bills also contain bread)
-
----
-
-## Visualizations
-
-### Item × Item Co-occurrence Matrix Heatmap
-![Item x Item Co-occurrence Matrix](cooccurrence_heatmap.png)
-
-### Support of Each Item
-![Support of Each Item](item_support_bar.png)
 
 ---
 
